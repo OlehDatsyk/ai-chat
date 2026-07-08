@@ -318,7 +318,7 @@ Browser (script.js)
 Flask app (app.py)
    │  reads/writes session history
    ▼
-ChatHistory (chat_history.py)   ← in-memory, per session_id
+ChatHistory (chat_history.py)   <- in-memory, per session_id
    │
    ▼
 AIService (ai_service.py)
