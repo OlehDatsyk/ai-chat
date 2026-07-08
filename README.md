@@ -53,21 +53,21 @@ You do **not** need any prior Flask or OpenAI API experience - every step below 
 
 ```
 ai-chat/
-├── app.py                  # Flask application (routes, streaming endpoint)
-├── ai_service.py           # OpenAI Responses API wrapper (streaming logic)
-├── config.py                # Loads & validates environment variables
-├── chat_history.py         # In-memory conversation history per session
+├── app.py # Flask application (routes, streaming endpoint)
+├── ai_service.py # OpenAI Responses API wrapper (streaming logic)
+├── config.py # Loads & validates environment variables
+├── chat_history.py # In-memory conversation history per session
 ├── templates/
-│   └── index.html          # Main chat page (Jinja2 template)
+│   └── index.html # Main chat page (Jinja2 template)
 ├── static/
 │   ├── css/
-│   │   └── style.css       # All styling (dark/light themes, responsive)
+│   │   └── style.css # All styling (dark/light themes, responsive)
 │   └── js/
-│       └── script.js       # Chat UI logic, streaming fetch, markdown render
-├── requirements.txt         # Python dependencies
-├── .env.example             # Template for your environment variables
+│       └── script.js # Chat UI logic, streaming fetch, markdown render
+├── requirements.txt # Python dependencies
+├── .env.example # Template for your environment variables
 ├── .gitignore
-└── README.md                 # You are here
+└── README.md # You are here
 ```
 
 **Why this structure?** Each Python file has a single responsibility:
