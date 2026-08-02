@@ -367,7 +367,7 @@ All variables live in `.env` (copied from `.env.example`):
 |------------------------------|----------|-------------------------------|-----------------------------------------------------------|
 | `OPENAI_API_KEY`             | ✅ Yes    | -                              | Your secret OpenAI API key                                 |
 | `OPENAI_MODEL`                | No       | `gpt-4o-mini`                  | Which OpenAI model to use                                   |
-| `OPENAI_TEMPERATURE`          | No       | `0.7`                          | Sampling randomness, `0.0`–`2.0`                            |
+| `OPENAI_TEMPERATURE`          | No       | `0.7`                          | Sampling randomness, `0.0`-`2.0`                            |
 | `OPENAI_MAX_OUTPUT_TOKENS`    | No       | `1024`                         | Max tokens generated per reply                               |
 | `SYSTEM_PROMPT`               | No       | (built-in helpful assistant)   | Instructions sent with every request                         |
 | `MAX_HISTORY_MESSAGES`        | No       | `20`                           | How many past turns are kept per session                      |
