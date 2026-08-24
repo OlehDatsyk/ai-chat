@@ -132,7 +132,7 @@ This extension gives VS Code the ability to understand Python files, detect your
 
 1. Make sure the `ai-chat` project folder is saved somewhere you'll remember, e.g. your `Documents` folder.
 2. Open VS Code.
-3. Go to **File -> Open Folder…** (on macOS: **File -> Open…**).
+3. Go to **File -> Open Folder...** (on macOS: **File -> Open...**).
 4. Select the `ai-chat` folder and click **Select Folder** / **Open**.
 5. You should now see the project's files listed in the sidebar on the left: `app.py`, `ai_service.py`, `config.py`, etc.
 6. Open the built-in terminal: go to **Terminal -> New Terminal** in the top menu, or press `` Ctrl+` `` (backtick). A terminal panel will open at the bottom, already pointed at your project folder.
@@ -249,7 +249,7 @@ Your project has a file called `.env.example`, which is a *template*. You need t
 | `SYSTEM_PROMPT` | Instructions given to the AI before every conversation | a helpful-assistant default |
 | `MAX_HISTORY_MESSAGES` | How many past messages the AI remembers | `20` |
 | `FLASK_SECRET_KEY` | Used to secure your session cookie - change this to any random string | placeholder value |
-| `FLASK_PORT` | Which port the app runs on | `5000` |
+| `FLASK_PORT` | Which port the app runs on | `8000` |
 
 You can leave all of these at their defaults for your first run.
 
@@ -279,14 +279,14 @@ python app.py
 
 You should see log output ending with something like:
 ```
-Starting AI Chat on http://127.0.0.1:5000
+Starting AI Chat on http://127.0.0.1:8000
 ```
 
 ### Opening the app in your browser
 
 Open your web browser and go to:
 ```
-http://127.0.0.1:5000
+http://127.0.0.1:8000
 ```
 
 You should see the AI Chat interface. To stop the server, click back into the terminal window and press `Ctrl+C`.
@@ -301,7 +301,7 @@ Once the app is running and open in your browser, try these quick checks:
 2. **Memory check:** send "My name is Alex," then send "What's my name?" - the AI should correctly answer "Alex," confirming conversation memory works.
 3. **Markdown check:** ask "Show me a Python hello world example" - the reply should render as a nicely formatted, syntax-highlighted code block, not raw text with asterisks/backticks.
 4. **Clear chat:** click **Clear chat** - the conversation should disappear from view, and if you refresh the page, it should stay cleared (this confirms the server-side memory was reset too, not just the browser view).
-5. **Health check (optional, technical):** visit `http://127.0.0.1:5000/api/health` directly in your browser - you should see a small JSON response like `{"status": "ok", "model": "gpt-4o-mini"}`.
+5. **Health check (optional, technical):** visit `http://127.0.0.1:8000/api/health` directly in your browser - you should see a small JSON response like `{"status": "ok", "model": "gpt-4o-mini"}`.
 
 If all of these work, your setup is correct.
 
@@ -315,7 +315,7 @@ If all of these work, your setup is correct.
 - **Clear chat / New Chat:** either the "Clear chat" link under the input box, or "New Chat" in the sidebar, wipes the current conversation (both what you see and what the server remembers).
 - **Dark / Light mode:** use the toggle switch at the bottom of the left sidebar.
 - **Sidebar info:** shows which AI model and temperature setting are currently active (configured via `.env`).
-- **Error messages:** if something goes wrong (e.g. bad API key, rate limit, no internet), a red banner appears at the bottom of the chat explaining the problem - click the `×` to dismiss it.
+- **Error messages:** if something goes wrong (e.g. bad API key, rate limit, no internet), a red banner appears at the bottom of the chat explaining the problem - click the `x` to dismiss it.
 
 ---
 
@@ -339,7 +339,7 @@ Your key is wrong, expired, or was revoked. Generate a fresh one (Step 10) and u
 **"Rate limit exceeded" shown in the chat**
 You've hit OpenAI's usage limit for your account. Check <https://platform.openai.com/usage>, wait a bit, or increase your billing limit.
 
-**Port 5000 already in use**
+**Port 8000 already in use**
 Something else on your computer is using that port (on macOS, this is often the AirPlay Receiver feature). Add `FLASK_PORT=5001` to your `.env` file and restart the app, then visit `http://127.0.0.1:5001` instead.
 
 **Nothing streams / the page just spins forever**

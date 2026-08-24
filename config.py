@@ -3,7 +3,7 @@
 Loads and validates all configuration values from environment variables.
 Centralizing configuration here follows the Single Responsibility Principle
 and keeps the rest of the application environment-agnostic. No secret is
-ever hardcoded — everything comes from the process environment / .env file.
+ever hardcoded - everything comes from the process environment / .env file.
 """
 from __future__ import annotations
 
@@ -76,7 +76,7 @@ class Config:
     FLASK_SECRET_KEY: str = "dev-secret-key-change-me"
     FLASK_DEBUG: bool = False
     FLASK_HOST: str = "127.0.0.1"
-    FLASK_PORT: int = 5000
+    FLASK_PORT: int = 8000
     MAX_HISTORY_MESSAGES: int = 20
 
     @staticmethod
@@ -103,6 +103,6 @@ class Config:
             FLASK_SECRET_KEY=os.getenv("FLASK_SECRET_KEY", "dev-secret-key-change-me"),
             FLASK_DEBUG=_get_bool("FLASK_DEBUG", False),
             FLASK_HOST=os.getenv("FLASK_HOST", "127.0.0.1"),
-            FLASK_PORT=_get_int("FLASK_PORT", 5000),
+            FLASK_PORT=_get_int("FLASK_PORT", 8000),
             MAX_HISTORY_MESSAGES=_get_int("MAX_HISTORY_MESSAGES", 20),
         )

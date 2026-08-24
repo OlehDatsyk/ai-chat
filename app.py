@@ -4,8 +4,8 @@ Run with:
     python app.py
 
 This module wires together config, chat_history, and ai_service into a
-small set of HTTP routes. It contains no OpenAI-specific code — that logic
-lives entirely in ai_service.py — which keeps this file focused purely on
+small set of HTTP routes. It contains no OpenAI-specific code - that logic
+lives entirely in ai_service.py - which keeps this file focused purely on
 HTTP concerns (routing, request/response handling, sessions).
 """
 from __future__ import annotations

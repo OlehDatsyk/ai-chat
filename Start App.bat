@@ -3,9 +3,9 @@ setlocal EnableDelayedExpansion
 title AI Chat - Startup
 color 0A
 
-echo ============================================
-echo   AI Chat - Windows Startup Script
-echo ============================================
+echo ==============================================================
+echo   AI Chat - Windows Startup Script (Was made by Oleh Datsyk)
+echo ==============================================================
 echo.
 
 REM ------------------------------------------------------------------
@@ -115,7 +115,7 @@ REM ------------------------------------------------------------------
 echo [6/6] Starting AI Chat...
 echo.
 echo ============================================
-echo   The app will open at: http://127.0.0.1:5000
+echo   The app will open at: http://127.0.0.1:8000
 echo   Press CTRL+C in this window to stop it.
 echo ============================================
 echo.

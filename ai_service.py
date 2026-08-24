@@ -6,7 +6,7 @@ the older Chat Completions API for new projects) to provide a simple,
 streaming-friendly interface for the rest of the application.
 
 Keeping all OpenAI-specific code in this single module means app.py never
-talks to the OpenAI SDK directly — a clean separation of concerns
+talks to the OpenAI SDK directly - a clean separation of concerns
 (Single Responsibility Principle) and makes it trivial to swap providers or
 mock this class in tests (Dependency Inversion Principle).
 """

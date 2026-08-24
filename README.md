@@ -267,14 +267,14 @@ python app.py
 You should see log output similar to:
 
 ```
-2026-07-08 10:00:00 [INFO] __main__: Starting AI Chat on http://127.0.0.1:5000
- * Running on http://127.0.0.1:5000
+2026-07-08 10:00:00 [INFO] __main__: Starting AI Chat on http://127.0.0.1:8000
+ * Running on http://127.0.0.1:8000
 ```
 
 Open your browser and go to:
 
 ```
-http://127.0.0.1:5000
+http://127.0.0.1:8000
 ```
 
 You should see the AI Chat interface. Type a message and press **Enter** - the assistant's
@@ -374,7 +374,7 @@ All variables live in `.env` (copied from `.env.example`):
 | `FLASK_SECRET_KEY`            | No       | `dev-secret-key-change-me`     | Used to sign session cookies - set a random value in production |
 | `FLASK_DEBUG`                  | No       | `False`                        | Enables Flask's debug/reload mode                              |
 | `FLASK_HOST`                   | No       | `127.0.0.1`                    | Interface to bind to                                             |
-| `FLASK_PORT`                   | No       | `5000`                         | Port to listen on                                                 |
+| `FLASK_PORT`                   | No       | `8000`                         | Port to listen on                                                 |
 
 ---
 
@@ -402,8 +402,8 @@ Your API key is invalid, revoked, or has a typo. Generate a new key at
 You've hit OpenAI's rate or quota limit. Check your usage/billing at
 <https://platform.openai.com/usage>. Wait a moment and try again, or reduce request frequency.
 
-### Port 5000 already in use
-Another process (or on macOS, AirPlay Receiver) is using port 5000.
+### Port 8000 already in use
+Another process (or on macOS, AirPlay Receiver) is using port 8000.
 - Change the port: add `FLASK_PORT=5001` to `.env`, then re-run `python app.py`.
 - Or stop the other process using that port.
 

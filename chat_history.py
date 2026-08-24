@@ -27,7 +27,7 @@ class ChatHistory:
     Each session (browser tab / user) is identified by a session_id string
     (see app.py, which uses Flask's signed session cookie to generate one).
     History lives only in server memory and is cleared when the app
-    restarts — perfectly fine for a demo/learning project. For production,
+    restarts - perfectly fine for a demo/learning project. For production,
     replace this class with a persistent store (Redis, PostgreSQL, etc.)
     while keeping the same public methods so app.py needs no changes.
     """

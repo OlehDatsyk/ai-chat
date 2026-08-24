@@ -28,9 +28,9 @@ fail_and_wait() {
     exit 1
 }
 
-echo "============================================"
-echo "  AI Chat - macOS Startup Script"
-echo "============================================"
+echo "============================================================"
+echo "  AI Chat - macOS Startup Script (Was made by Oleh Datsyk)"
+echo "============================================================"
 echo ""
 
 # ----------------------------------------------------------------------
@@ -146,7 +146,7 @@ fi
 echo "[6/6] Starting AI Chat..."
 echo ""
 echo "============================================"
-echo "  The app will open at: http://127.0.0.1:5000"
+echo "  The app will open at: http://127.0.0.1:8000"
 echo "  Press CTRL+C in this window to stop it."
 echo "============================================"
 echo ""

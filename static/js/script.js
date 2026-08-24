@@ -1,5 +1,5 @@
 /**
- * AI Chat — client-side application logic.
+ * AI Chat - client-side application logic.
  *
  * Responsibilities:
  *  - Send user messages to /api/chat and stream the assistant's reply
@@ -7,7 +7,7 @@
  *  - Manage the empty state, typing indicator, auto-scroll, auto-resize
  *  - Copy-to-clipboard, clear-chat, and dark/light theme toggling
  *
- * No external framework is used — plain DOM APIs keep the project easy to
+ * No external framework is used - plain DOM APIs keep the project easy to
  * read and modify for beginners.
  */
 (() => {
