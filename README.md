@@ -1,5 +1,9 @@
 # AI Chat - Streaming Chat App with the OpenAI Responses API
 
+> **Live demo:** [ai-chat-1h13.onrender.com](https://ai-chat-1h13.onrender.com) · **Repository:** [OlehDatsyk/ai-chat](https://github.com/OlehDatsyk/ai-chat)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 A production-quality, ChatGPT-style chat application built with **Python, Flask, and the
 OpenAI Responses API**. It streams answers token-by-token, remembers your conversation,
 renders Markdown and code with syntax highlighting, and supports dark/light mode - all
